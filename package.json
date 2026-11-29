@@ -1,0 +1,15 @@
+{
+  "name": "job-board",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small job board with persistent saved jobs",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

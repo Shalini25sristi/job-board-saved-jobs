@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Job Board</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="site-header__intro">
+        <p class="eyebrow">Small job board</p>
+        <h1>Find work worth saving</h1>
+        <p class="intro">Browse open roles, save the ones you like, and come back to them later.</p>
+      </div>
+      <a class="saved-link" href="#saved-jobs">
+        Saved jobs
+        <span id="saved-count" class="count" aria-label="0 saved jobs">0</span>
+      </a>
+    </header>
+
+    <main id="main" class="layout">
+      <section class="panel" aria-labelledby="jobs-heading">
+        <div class="panel-heading">
+          <div>
+            <h2 id="jobs-heading">Open roles</h2>
+            <p class="hint">Save a role to add it to your list.</p>
+          </div>
+          <p id="status" class="status" role="status" aria-live="polite"></p>
+        </div>
+        <ul id="job-list" class="job-list" aria-busy="true"></ul>
+      </section>
+
+      <aside id="saved-jobs" class="panel panel--saved" aria-labelledby="saved-heading">
+        <div class="panel-heading">
+          <div>
+            <h2 id="saved-heading">Saved jobs</h2>
+            <p class="hint">Your saved roles stay here after a reload.</p>
+          </div>
+        </div>
+        <p id="saved-empty" class="empty">No saved jobs yet. Save a role to see it here.</p>
+        <ul id="saved-list" class="job-list job-list--saved"></ul>
+      </aside>
+    </main>
+
+    <noscript>
+      <p class="noscript">This job board needs JavaScript to save jobs.</p>
+    </noscript>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>

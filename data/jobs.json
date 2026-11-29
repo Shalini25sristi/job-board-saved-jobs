@@ -1,0 +1,90 @@
+[
+  {
+    "id": "job-1",
+    "title": "Frontend Developer",
+    "company": "Northwind Labs",
+    "location": "Remote",
+    "type": "Full-time",
+    "salary": "$70,000 - $90,000",
+    "description": "Build accessible, responsive interfaces for a small product team using modern JavaScript and CSS.",
+    "tags": ["JavaScript", "CSS", "Accessibility"],
+    "postedAt": "2026-11-20"
+  },
+  {
+    "id": "job-2",
+    "title": "Backend Developer",
+    "company": "Blue Harbor",
+    "location": "Bengaluru (Hybrid)",
+    "type": "Full-time",
+    "salary": "₹12 - ₹18 LPA",
+    "description": "Design and maintain Node.js services and REST APIs that power our customer dashboard.",
+    "tags": ["Node.js", "REST", "PostgreSQL"],
+    "postedAt": "2026-11-18"
+  },
+  {
+    "id": "job-3",
+    "title": "Data Analyst",
+    "company": "Cedar & Co.",
+    "location": "Pune (On-site)",
+    "type": "Full-time",
+    "salary": "₹8 - ₹12 LPA",
+    "description": "Turn product and operations data into clear reports, dashboards, and recommendations.",
+    "tags": ["SQL", "Excel", "Visualisation"],
+    "postedAt": "2026-11-16"
+  },
+  {
+    "id": "job-4",
+    "title": "Product Designer",
+    "company": "Kite Studio",
+    "location": "Remote",
+    "type": "Contract",
+    "salary": "$45 - $65 per hour",
+    "description": "Own end-to-end design for a new scheduling tool, from early sketches to polished prototypes.",
+    "tags": ["Figma", "Prototyping", "User research"],
+    "postedAt": "2026-11-14"
+  },
+  {
+    "id": "job-5",
+    "title": "QA Engineer",
+    "company": "Orbit Systems",
+    "location": "Hyderabad (Hybrid)",
+    "type": "Full-time",
+    "salary": "₹7 - ₹11 LPA",
+    "description": "Write and maintain automated tests for web applications and help the team ship confidently.",
+    "tags": ["Testing", "JavaScript", "CI"],
+    "postedAt": "2026-11-12"
+  },
+  {
+    "id": "job-6",
+    "title": "Technical Writer",
+    "company": "Lantern Docs",
+    "location": "Remote",
+    "type": "Part-time",
+    "salary": "$30 - $40 per hour",
+    "description": "Create clear guides and API references for developer tools, working closely with engineers.",
+    "tags": ["Writing", "API documentation", "Markdown"],
+    "postedAt": "2026-11-10"
+  },
+  {
+    "id": "job-7",
+    "title": "DevOps Engineer",
+    "company": "Redwood Cloud",
+    "location": "Remote",
+    "type": "Full-time",
+    "salary": "$85,000 - $110,000",
+    "description": "Improve deployment pipelines, monitoring, and infrastructure reliability for a growing platform.",
+    "tags": ["Linux", "Docker", "CI/CD"],
+    "postedAt": "2026-11-08"
+  },
+  {
+    "id": "job-8",
+    "title": "Mobile Developer",
+    "company": "Sunbeam Apps",
+    "location": "Mumbai (Hybrid)",
+    "type": "Full-time",
+    "salary": "₹10 - ₹16 LPA",
+    "description": "Build and release features for a cross-platform mobile app used by small businesses.",
+    "tags": ["React Native", "TypeScript", "Mobile"],
+    "postedAt": "2026-11-05"
+  }
+]
